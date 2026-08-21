@@ -37,7 +37,7 @@
 
     <form id="form1" runat="server">
 
-        <h2>State List</h2>
+        <h2>State List order by Name</h2>
 
         <asp:GridView ID="gvState"
             runat="server"

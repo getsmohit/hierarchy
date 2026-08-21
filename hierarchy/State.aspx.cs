@@ -31,9 +31,7 @@ namespace hierarchy
                 new SqlConnection(connectionString))
             {
                 string query = @"
-                    SELECT StateID, Name_E
-                    FROM State
-                    ORDER BY Name_E";
+                    SELECT StateID, Name_E FROM State ORDER BY Name_E";
 
                 using (SqlCommand cmd =
                     new SqlCommand(query, con))
